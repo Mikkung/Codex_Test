@@ -1,0 +1,1 @@
+export const money=(n:number)=>new Intl.NumberFormat('th-TH',{style:'currency',currency:'THB',maximumFractionDigits:0}).format(n||0);export const num=(n:number)=>new Intl.NumberFormat('th-TH').format(n||0);export const pct=(n:number)=>`${((n||0)*100).toFixed(1)}%`;export const safeDiv=(a:number,b:number)=>b? a/b:0;

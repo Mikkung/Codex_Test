@@ -1,0 +1,1 @@
+export function MetricCard({label,value,help}:{label:string;value:React.ReactNode;help?:string}){return <div className="card"><p className="text-sm font-medium text-slate-500">{label}</p><div className="mt-2 text-3xl font-black text-slate-950">{value}</div>{help&&<p className="mt-2 text-xs text-slate-500">{help}</p>}</div>}
