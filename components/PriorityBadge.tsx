@@ -1,0 +1,1 @@
+const colors:Record<string,string>={low:'bg-slate-100 text-slate-700',medium:'bg-amber-100 text-amber-700',high:'bg-rose-100 text-rose-700'};export function PriorityBadge({value}:{value:string}){return <span className={`rounded-full px-2.5 py-1 text-xs font-bold ${colors[value]}`}>{value}</span>}
